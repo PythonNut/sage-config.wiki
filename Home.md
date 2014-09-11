@@ -20,7 +20,7 @@ Compute, in an exploding tree all possible alternative forms of `expression` use
 # `S`(expression)
 Find the simplest representation of `expression` judged by string length. Uses `S.forms`.
 ```python
->>> S.forms(sin(acos(x)))
+>>> S(sin(acos(x)))
 sqrt(-x^2 + 1)
 ```
 
