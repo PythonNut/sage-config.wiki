@@ -39,3 +39,6 @@ units.mass.kilogram*units.length.meter^2/units.time.second^3
 ```
 # ~`S`
 The set of primes
+
+# `S`*(_float_ __x__)
+Converts `x` to its closest rational approximation.
