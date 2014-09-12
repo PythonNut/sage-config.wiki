@@ -8,8 +8,8 @@ A static class, contains functions that hook into the SymPy symbolic mathematics
 Another static class, contains functions to parse LaTeX strings, very beta. The eventual goal is to handle `LaTeX ==> SAGEmath` for easy cut-and-paste workflows.
 
 
-# `S`.forms(_expression_)
-Compute, in an exploding tree all possible alternative forms of `expression` uses all modifiers that I know in both SAGE and SymPy. Some modifiers are not safe. It is up to the user to judge the forms.
+# `S`.forms(_expr_ __x__)
+Compute, in an exploding tree all possible alternative forms of `x` uses all modifiers that I know in both SAGE and SymPy. Some modifiers are not safe. It is up to the user to judge the forms.
 ```python
 >>> S.forms(sqrt((x+1)*(x-1) + 1))
 [x, sqrt(x^2), sqrt((x + 1)*(x - 1) + 1)]
@@ -17,16 +17,23 @@ Compute, in an exploding tree all possible alternative forms of `expression` use
 [sqrt(-x^2 + 1), sqrt(-(x + 1)*(x - 1)), sqrt(x + 1)*sqrt(-x + 1)]
 ```
 
-# `S`(expression)
-Find the simplest representation of `expression` judged by string length. Uses `S.forms`.
+# `S`(_expr_ __x__)
+Find the simplest representation of `x` judged by string length. Uses `S.forms`.
 ```python
 >>> S(sin(acos(x)))
 sqrt(-x^2 + 1)
 ```
 
-# `S`(_x_, [_from1_ == _to1_, _from2_ == _to2_ ... ])
+# `S`(_expr_ __x__, [_expr_ __from1__ == __to1__, __from2__ == __to2__ ... ])
 Substitute all occurrences of `from_` to `to_` in expression `x`. Substitution is smart, handling equivalent expressions.
 ```python
 >>> S(sqrt((x+1)^2), [x+1 == y^2])
 sqrt(y^4)
+```
+
+# `S`(_string_ __x__)
+Both parses the string for LaTeX expressions and does intelligent "unit expansion" (because physics is so annoying with the default SAGE config). 
+```python
+>>> S("kg*m^2/s^3")
+units.mass.kilogram*units.length.meter^2/units.time.second^3
 ```
