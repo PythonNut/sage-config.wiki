@@ -37,3 +37,5 @@ Both parses the string for LaTeX expressions and does intelligent "unit expansio
 >>> S("kg*m^2/s^3")
 units.mass.kilogram*units.length.meter^2/units.time.second^3
 ```
+# ~`S`
+The set of primes
