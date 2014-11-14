@@ -46,8 +46,8 @@ Converts `x` to its closest rational approximation.
 # `S`([_number_ __x1__, _number_ __x2__, [...]])
 Produces a SAGE vector: `vector([x1, x2, [...]])`
 
-# `S`([[x1, x2, [...]]])
+# `S`([ [x1, x2, [...]] ])
 Produces a Numpy array: `numpy.array([x1, x2, [...]])`
 
-# `S`([[ x11, x12, [...]],[x21, x22, [...]],[...]])
+# `S`([ [ x11, x12, [...]],[x21, x22, [...]],[...] ])
 Produces a Numpy array: `numpy.array([[x11, x12, [...]], [x21, x22, [...]], [...]])`
