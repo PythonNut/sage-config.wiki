@@ -43,11 +43,11 @@ The set of primes
 # `S`*(_float_ __x__)
 Converts `x` to its closest rational approximation.
 
+# `S`*(_int_ __x__)
+Returns the prime factorization of __x__.
+
 # `S`([_number_ __x1__, _number_ __x2__, [...]])
 Produces a SAGE vector: `vector([x1, x2, [...]])`
-
-# `S`(_float_ __x__)
-Return the `Rational()` of x.
 
 # `S`([ [_number_ __x1__, _number_ __x2__, [...]] ])
 Produces a Numpy array: `S([[x1, x2, [...]]])`
