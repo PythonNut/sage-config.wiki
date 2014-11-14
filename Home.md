@@ -1,4 +1,4 @@
-This is where I enumerate the functions of my magic object `S`.
+This is where I enumerate the capabilities of my magic object `S`.
 
 # `S`.SymPy
 A static class, contains functions that hook into the SymPy symbolic mathematics library. Handles bidirectional communication between SymPy and SAGE.
@@ -44,4 +44,10 @@ The set of primes
 Converts `x` to its closest rational approximation.
 
 # `S`([_number_ __x1__, _number_ __x2__, [...]])
-Produces a SAGE `vector([x1, x2, [...]])`
+Produces a SAGE vector: `vector([x1, x2, [...]])`
+
+# `S`([[__x1__, __x2__, [...]]])
+Produces a Numpy array: `numpy.array([x1, x2, [...]])`
+
+# `S`([[__x11__, __x12__, [...]],[__x21__, __x22__, [...]],[...]])
+Produces a Numpy array: `numpy.array([[x11, x12, [...]], [x21, x22, [...]], [...]])`
