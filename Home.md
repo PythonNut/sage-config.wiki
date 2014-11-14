@@ -43,5 +43,5 @@ The set of primes
 # `S`*(_float_ __x__)
 Converts `x` to its closest rational approximation.
 
-# `S`([_number_ __x1__, _number __x2__, [...]])
+# `S`([_number_ __x1__, _number_ __x2__, [...]])
 Produces a SAGE `vector([x1, x2, [...]])`
