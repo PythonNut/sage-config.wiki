@@ -49,5 +49,8 @@ Produces a SAGE vector: `vector([x1, x2, [...]])`
 # `S`([ [__x1__, __x2__, [...]] ])
 Produces a Numpy array: `numpy.array([x1, x2, [...]])`
 
-# `S`([ [ __x11__, __x12__, [...]],[__x21__, __x22__, [...]],[...] ])
-Produces a Numpy array: `numpy.array([[x11, x12, [...]], [x21, x22, [...]], [...]])`
+# `S`([ [ __x1__, __x2__, [...]],[__x3__, __x4__, [...]],[...] ])
+Produces a Numpy array: `numpy.array([[x1, x2, [...]], [x3, x4, [...]], [...]])`
+
+# `S`([_expr_ __e1__, _expr_ __e2__, [...]])
+Equivalent to `map(S, [e1, e2, [...]])`
