@@ -57,3 +57,17 @@ Equivalent to `map(S, [e1, e2, [...]])`
 
 # `S`([_expr_ __e1__, _expr_ __e2__, [...]], [_expr_ __s1__, _expr_ __s2__, [...]])
 Equivalent to `map(lambda x: S(x,[s1, s2, [...]]), [e1, e2, [...]])`
+
+# `S`(_expr_ __e__, _number_ __from__, _number_ __to__)
+Compute `e(to) - e(from)`
+```python
+>>> S(x^2, 1, 4)
+15
+```
+
+# `S`(_expr_ __e__, _number_ __from__, _number_ __to__, _expr_ __var__)
+Compute `e(to) - e(from)` over variable __var__.
+```python
+>>> S(x^2 * y, 1, 4, x)
+15*y
+```
