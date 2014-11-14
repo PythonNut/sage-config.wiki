@@ -54,3 +54,6 @@ Produces a Numpy array: `numpy.array([[x1, x2, [...]], [x3, x4, [...]], [...]])`
 
 # `S`([_expr_ __e1__, _expr_ __e2__, [...]])
 Equivalent to `map(S, [e1, e2, [...]])`
+
+# `S`([_expr_ __e1__, _expr_ __e2__, [...]], [_expr_ __s1__, _expr_ __s2__, [...]])
+Equivalent to `map(lambda x: S(x,[s1, s2, [...]]), [e1, e2, [...]])`
