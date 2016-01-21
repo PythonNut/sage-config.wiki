@@ -1,4 +1,4 @@
-This is where I enumerate the capabilities of my magic object `S`.
+This is where I enumerate the capabilities of my magic object `S`. Unfortunately, this is hopelessly incomplete.
 
 # `S`.SymPy
 A static class, contains functions that hook into the SymPy symbolic mathematics library. Handles bidirectional communication between SymPy and SAGE.
